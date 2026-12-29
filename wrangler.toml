@@ -1,3 +1,4 @@
+# warp-yaml deployment
 name = "warp-yaml"
 main = "_worker.js"
 compatibility_date = "2024-11-06"
@@ -8,6 +9,7 @@ compatibility_flags = []
 [[kv_namespaces]]
 binding = "KV"
 id = "6f16cd03da8f4fcca12e1a9e46a3456d"
+
 
 
 
